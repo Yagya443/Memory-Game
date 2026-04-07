@@ -1,4 +1,4 @@
-import NewGameBtn from "./newGameBtn";
+import NewGameBtn from "./NewGameBtn";
 import Score from "./Score";
 
 
