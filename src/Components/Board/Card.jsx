@@ -9,7 +9,7 @@ const Card = ({ card, onClick, idx }) => {
     return (
         <div
             onClick={onClick}
-            className="w-20 h-20 flex items-center justify-center text-3xl border-2 rounded-lg cursor-pointer hover:scale-105 transition bg-[#0f172a] text-white"
+            className="individual-card w-20 h-20 flex items-center justify-center text-3xl border-2 rounded-lg cursor-pointer hover:scale-105 transition bg-[#0f172a] text-white"
         >
             {!isVisible ? "?" : card}
         </div>
