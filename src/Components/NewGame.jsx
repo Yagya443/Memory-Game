@@ -14,10 +14,10 @@ const NewGame = () => {
     return (
         <div
             className={`fixed inset-0 bg-blue-900 flex justify-center items-center
-            transition-transform duration-700 ease-in-out
+            transition-transform duration-500 ease-in-out
             ${exit ? "-translate-y-full" : "translate-y-0"}`}
         >
-            <h1 className="text-9xl text-white font-semibold">New Game</h1>
+            <h1 className="text-9xl text-white font-semibold">Welcome</h1>
         </div>
     );
 };

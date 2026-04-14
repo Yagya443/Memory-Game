@@ -48,7 +48,6 @@ const GameProvider = ({ children }) => {
     };
 
     const handleFlip = (idx) => {
-
         if (flipped.includes(idx)) {
             setFlipped(flipped.filter((i) => i !== idx));
             return;
